@@ -5,8 +5,7 @@
    read from this file — you don't need to touch the HTML/CSS/JS
    for content changes.
 
-   Rerun scripts/gen-sitemap.js after adding or renaming a project, and
-   scripts/gen-agents-highlight.js after re-recording the Ops Team's day.
+   Rerun scripts/gen-sitemap.js after adding or renaming a project.
    ============================================================ */
 
 const PORTFOLIO = {
@@ -83,20 +82,6 @@ const PORTFOLIO = {
       skills: ["Design"],
     },
   ],
-
-  // ---- Home page: AI agents section [2] (between What I do and Projects) ----
-  // The Ops Team block. `title` and `body` repeat the registry's name and
-  // problem line (keep them in sync; scripts/gen-agents-highlight.js fails
-  // if they drift). The board's values come from the real recording, and that
-  // script writes them into index.html: rerun it after re-recording the day.
-  agentsHighlight: {
-    headlineDim: "Most chatbots answer one question.",
-    headline: "This team runs the whole day.",
-    sub: "Eight AI agents pass work to each other, from the first text to the owner's end-of-day brief. Watch a whole day, then try any of them yourself.",
-    cta: { label: "See the team", url: "/agents" },
-    heroPill: "New: the AI Ops Team",
-    ops: { agent: "ops-team", title: "Ops Team", business: "Harbourline Plumbing", body: "Eight agents run a plumber's whole day, handing work to each other.", cta: "Run the day", url: "/agents?play=1#ops-team" },
-  },
 
   // ---- Home page: Niche filter bar (above the project grid) ----
   // Each entry becomes a segment in the centered filter pill. `id` must
@@ -198,16 +183,6 @@ const PORTFOLIO = {
         { label: "Automated Actions", value: "28" },
       ],
       links: [{ label: "Kingdomes", url: "https://kingdomes.com.au" }],
-    },
-    {
-      id: "agents",
-      niche: "automation",
-      llm: "AI Ops Team & Agents (russelpineda.com/agents). The AI Ops Team is eight AI agents running a plumber's whole day at Harbourline Plumbing, a fictional Sydney Inner West business, handing work to each other and sharing one fact sheet, customer list and technician calendar. The Run the day story walks through ten customer moments one at a time, from a burst pipe text at 7:05am to the owner's brief at 5:05pm, replaying saved answers from real runs at no API cost to visitors. The eight are Front Desk, New Lead Reply, Quote Builder with a one-page quote that prints to PDF, a Scheduler where emergencies go first and customers only ever get a window, After-Job Check-in which writes the payment reminder and review request, Review Guardian, Old Quote Follow-up, and the Owner's Daily Brief. There are also four single agents to try on their own, each working only from a fictional business's fact sheet. New Lead Reply for Harbourline Plumbing qualifies a new lead as hot, warm or cold, decides whether the job is an emergency and, if so, drafts an alert for the on-call plumber, writes a text reply under 320 characters that asks only for what is missing and quotes the correct call-out fee, suggests a booking window, and fills a customer card. The AI Front Desk for Brightwater Dental, a fictional Brisbane northside clinic, is a website chatbot: it answers questions from the clinic's fact sheet, collects booking details one at a time and sends a booking request, and hands anything clinical to the dentist instead of answering, telling patients with red-flag symptoms to call 000 or go to an emergency department. Review Guardian for Torque & Co Auto Service, a fictional Melbourne mechanic, reads a new Google review, alerts the owner on 1 and 2 star reviews with a check against the internal job note, drafts a calm public reply under 80 words that never argues or reveals private job details, and writes a private follow-up to the customer. Old Quote Follow-up for Stonebridge Bathrooms, a fictional Perth renovator, takes 5 to 8 old quotes and in one call sorts every lead into contact now, check in later or don't contact, works out quote age and expiry on the server, never messages anyone who opted out or went elsewhere, and drafts compliant texts with the sender's name and an opt-out line, with no discounts or urgency tricks. Each step is a node on a pannable workflow canvas that lights up in order after a single Gemini 3.6 Flash call with structured JSON output, and server-side checks enforce the fee, price, length, clinical-safety, review-reply and messaging-compliance rules. Examples replay saved runs; your own input runs live. Built in plain HTML, CSS and JavaScript with one Vercel serverless function.",
-      title: "AI Ops Team & Agents",
-      tag: "AI Agents Demo",
-      size: "wide",
-      page: "/agents",
-      cover: "url('assets/agents-cover-b.jpg')",
     },
     
    

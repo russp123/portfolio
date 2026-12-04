@@ -1,11 +1,9 @@
 /* ============================================================
    RUSSELLM chat widget: on every page, so it lives in its own file.
-   The portfolio pages get their colours from css/style.css; /agents
-   has its own tokens and a dock and side panel to stay clear of (see
-   the end of this file).
+   The pages get their colours from css/style.css.
    ============================================================ */
 
-/* One blue for the chat, matching /agents in each theme. */
+/* One blue for the chat in each theme. */
 :root { --rl-blue: #2860f0; --rl-on-blue: #fff; }
 html[data-theme="dark"] { --rl-blue: #6b97ff; --rl-on-blue: #0b1530; }
 
@@ -262,27 +260,3 @@ html[data-theme="dark"] { --rl-blue: #6b97ff; --rl-on-blue: #0b1530; }
   .russellm-drawer, .russellm-preview, .russellm-toggle, .russellm-toggle svg { transition: none; }
 }
 
-/* ---------------- On /agents ---------------- */
-.agents-app {
-  --bg: var(--ag-bg);
-  --bg-elevated: var(--ag-surface);
-  --border: var(--ag-border-strong);
-  --badge-border: var(--ag-accent-ring);
-  --text-primary: var(--ag-text);
-  --text-secondary: var(--ag-text-2);
-  --text-tertiary: var(--ag-text-2);
-}
-/* .agents-app button sets color: inherit, which would beat these. */
-.agents-app .russellm-toggle,
-.agents-app .russellm-send { color: #fff; }
-/* An agent's run on the canvas isn't the moment for a preview card. */
-.agents-app.is-workspace .russellm-preview { display: none; }
-/* Beside the side panel, so it never covers the chat agents' Send button. */
-.agents-app.is-workspace:has(.ag-panel:not([hidden]):not(.is-sheet)) { --rl-right: calc(var(--ag-panel-w, 400px) + 28px); }
-@media (max-width: 699px) {
-  /* Above the bottom dock, and above the canvas's Open chat button. */
-  .agents-app { --rl-bottom: calc(var(--ag-dock-space) + 6px); }
-  .agents-app.is-workspace { --rl-bottom: calc(var(--ag-dock-space) + 62px); }
-  /* The bottom sheet has its own composer to keep clear. */
-  .agents-app:has(.ag-panel.is-sheet:not([hidden])) .russellm-toggle { display: none; }
-}

@@ -97,7 +97,7 @@ ${BIO.links.map((l) => `- ${l}`).join("\n")}
 
 Current stance on work: ${BIO.cta}`;
 
-// Safety net, same idea as api/agent.js: whatever the model writes, no dash
+// Safety net: whatever the model writes, no dash
 // reaches the visitor. A range reads "6 to 10" or "A to F". A dash after a two-word
 // lead-in becomes a colon ("Short answer: yes"). The rest become commas.
 const DASHES = "\\u2012-\\u2015";
