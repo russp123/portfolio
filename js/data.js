@@ -23,16 +23,16 @@ const PORTFOLIO = {
   // ---- Long-form bio (plain text) ----
   // The homepage shows `aboutHtml` above; the RUSSELLM chat speaks from
   // this fuller version instead. api/_bio.js reads it as `about`.
-  bio: "I'm a full-stack developer who looks after the whole technical side of a service business, not just one slice of it. Since October 2025 I've been lead developer for Kingdomes Leisure in Australia, working remotely. I built their Glamporise site on WordPress Multisite (94 for performance on Google PageSpeed), set up GoHighLevel as the CRM behind their landing pages and Stripe checkout funnels, and handle the email side through Mailgun. When their sites were hit by a coordinated DDoS attack, I stopped it within two hours and then hardened everything with Cloudflare.\n\nBefore that I was an associate software engineer at La Rose Noire Philippines, where I built internal web apps in PHP, JavaScript and Python, and a trainee at Cloudstaff, where I worked on their Floors product in CakePHP. If something you're working on needs that kind of range, I'd be glad to hear about it.",
+  bio: "I'm a full-stack developer who looks after the whole technical side of a service business, not just one slice of it. From October 2025 to November 2026 I was the software engineering lead for Kingdomes Leisure in Australia, working remotely. I built their Glamporise site on WordPress Multisite (94 for performance on Google PageSpeed), set up GoHighLevel as the CRM behind their landing pages and Stripe checkout funnels, and handled the email side through Mailgun. When their sites were hit by a coordinated DDoS attack, I stopped it within two hours and then hardened everything with Cloudflare.\n\nBefore that I was an associate software engineer at La Rose Noire Philippines, where I built internal web apps in PHP, JavaScript and Python, and a trainee at Cloudstaff, where I worked on their Floors product in CakePHP. If something you're working on needs that kind of range, I'd be glad to hear about it.",
 
   // ---- About page: Experience timeline ("The path so far") ----
   // Rendered by about.html; each roles[] entry is its own title line.
   // Year ranges are: en dash + \u2060 (word joiner) + \u00A0 (no-break
-  // space), so the narrow year column wraps as "Oct 2025" / "– Now".
+  // space), so the narrow year column wraps as "Oct 2025" / "– Nov 2026".
   // The no-break space alone is not enough: line breaking allows a break
-  // right after an en dash ("Oct 2025 –" / "Now"); the word joiner forbids it.
+  // right after an en dash ("Oct 2025 –" / "Nov 2026"); the word joiner forbids it.
   experience: [
-    { name: "<a href=\"https://kingdomes.com.au\">Kingdomes Leisure Pty Ltd</a> & <a href=\"https://glamporise.com\">Glamporise</a>", url: null, year: "Oct 2025 –\u2060\u00A0Now", roles: ["Lead Full-Stack Developer"] },
+    { name: "<a href=\"https://kingdomes.com.au\">Kingdomes Leisure Pty Ltd</a> & <a href=\"https://glamporise.com\">Glamporise</a>", url: null, year: "Oct 2025 –\u2060\u00A0Nov 2026", roles: ["Software Engineering Lead"] },
     { name: "La Rose Noire Philippines", url: "https://la-rose-noire.com/", year: "Jun –\u2060\u00A0Aug 2025", roles: ["Associate Software Engineer"] },
     { name: "Cloudstaff Global Workplace Inc.", url: "https://www.cloudstaff.com/", year: "Feb –\u2060\u00A0May 2025", roles: ["Associate Software Engineer Trainee", "Associate Software Quality Assurance Engineer Trainee"] },
   ],

@@ -27,7 +27,7 @@ const plain = (s) =>
     .replace(/\u00A0/g, " ")
     // The model copies the style of what it reads, so it reads no dashes.
     // Replies get the same treatment in api/chat.js as a safety net.
-    .replace(/\s*[\u2012-\u2015]\s*(?=(?:\d|Now\b|Present\b))/g, " to ")
+    .replace(/\s*[\u2012-\u2015]\s*(?=(?:\d|Now\b|Present\b|(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\b))/g, " to ")
     .replace(/(\w)\u2013(?=\w)/g, "$1 to ")
     .replace(/\s*[\u2012-\u2015]\s*/g, ", ")
     .trim();
