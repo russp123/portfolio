@@ -455,7 +455,7 @@ const PORTFOLIO = {
 
   // ---- Footer / top "Links" column (appears on every page) ----
   links: [
-    { label: "LinkedIn", url: "https://linkedin.com/in/russel-pineda-4b9441347" },
+    { label: "LinkedIn", url: "https://www.linkedin.com/in/russel-pineda/" },
     { label: "Instagram", url: "https://www.instagram.com/rssl.pn/" },
     { label: "Facebook", url: "https://www.facebook.com/rsslpnd" }
   ],
