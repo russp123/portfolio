@@ -345,6 +345,19 @@ const PORTFOLIO = {
     },
 
     {
+      // Bespoke page: lead-reactivation.html. No cover yet, so the
+      // tile and hero show the placeholder card.
+      id: "lead-reactivation",
+      niche: "automation",
+      llm: "Lead Reactivation Campaign (Kingdomes, July 2026): an email campaign Russel designed and built in GoHighLevel for a five-year-old list of about 1,900 contacts. One plain email asked one question with four one-tap answers (planning, later, learning, not for me). Each answer labelled the person and sent a reply that fitted, and people who were ready were asked whether they wanted a call, a text or an email. People who didn't answer got shorter follow-ups on days 4, 9 and 15, different for those who opened the first email and those who never did, and anyone still silent was labelled on day 22. Any answer, a tap or a typed reply, stopped the follow-ups. About 1 in 10 answered and nobody on the team had to read or sort a reply. Russel then found the numbers looked too good: email security scanners click every link, and each click counted as an answer (the giveaway was three nearly identical channel counts and only 3 typed replies), so 1 in 10 is an upper limit. Version 2 is his redesign, not what ran in July: a monitored reply address, real removal from marketing for people who say not for me, an instant team alert and call task for hot leads, and a real-visit check on every answer.",
+      title: "Lead Reactivation Campaign",
+      tag: "Email Automation",
+      badge: null,
+      size: "wide",
+      page: "/lead-reactivation",
+    },
+
+    {
       id: "email-designs",
       niche: "design",
       llm: "Email Campaign Design — a four-email launch sequence designed for Kingdomes' Aura Dome (Australia's first frameless geodesic dome), taking a subscriber from reveal to booked call: (1) the launch announcement, (2) a  trial-night offer at Bilpin with the full amount credited toward a deposit if they buy within 30 days, (3) a manufacturing/delivery update (50 units in 2026, priority vs standard delivery windows), and (4) a last-call follow-up (10 trial slots left, priority delivery nearly allocated). Scrolling story layouts with polaroid collages and a gold-and-white palette, sent through authenticated Mailgun infrastructure.",
